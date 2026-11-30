@@ -17,7 +17,7 @@ A personal portfolio showcasing my projects, skills, and development journey. --
 
 ## Overview
 
-This website is my personal portfolio. It is intended to showcase my abilities as a Frontend Developer as I continue to learn and grow. I plan to continue updating the portfolio as I learn and grow. This is Version 1.0.
+This website is my personal portfolio. It is intended to showcase my abilities as a Frontend Developer. I plan to continue updating the portfolio as I learn and grow. This is Version 1.0.
 
 ### Links
 
@@ -57,9 +57,9 @@ This website is my personal portfolio. It is intended to showcase my abilities a
 
 - <ins>**Responsive Design**</ins>: Adapts to desktop, tablet, and mobile devices.
 - <ins>**Interactive Navigation**</ins>: custom navigation cards that preview inner content upon hover at desktop and touch screen interactions on supported tablets. These interactions include allowing the user to click and read the previews, then having an additional popup that lets the user know they can touch again to continue.
-- <ins>**Multi-Page Layout**</ins>: Dedicated HTML pages for all four sections: About, Projects, Skills, & Contact.
+- <ins>**Multi-Page Layout**</ins>: Dedicated HTML pages for all four sections: About, Projects, Skills, and Contact.
 - <ins>**Accessibility Focused Design**</ins>: Semantic HTML, accessible navigation, screen reader functionality, and carefully considered color contrast.
-- <ins>**Contact & Social Links**</ins>: Direct links to Github, LinkedIn, Frontend Mentor, & email.
+- <ins>**Contact & Social Links**</ins>: Direct links to GitHub, LinkedIn, Frontend Mentor, & email.
 
 ### Accessibility
 
@@ -70,16 +70,16 @@ Accessibility as a whole has always been important to me. I want anyone and ever
 - Verified that any information that may be confusing (such as my popups) is hidden correctly as to not cause confusion with screen readers.
 - Used aria-labels to correctly label and identify the navigation elements.
 - Set up &lt;span&gt;'s within the &lt;a&gt; tags that allows the screen reader to recognize that the resumes are PDFs and that they open in new tabs. Then hid the information so that only a user using a screen reader would get it.
-- Used a root font size of 100% so that no matter what size the user has their px set to, it will scale with their settings.
+- Used a root font size of 100% so that no matter what size the user has their browser set to, it will scale accordingly.
 - Used Chrome Dev Tools Lighthouse to audit my site. Originally returned with a 96, I made improvements to bring it to 100.
 - Did a full keyboard check to ensure that a user could navigate the site using only a keyboard.
 - Used https://webaim.org/resources/contrastchecker/ to make sure that the contrasts of my site met accessibility standards.
 
 ### What I learned
 
-Oh, I learned so very much but here's a little bit on what I learned:
+Oh, I learned so very much but here's a little snippet:
 
-- How to better make pages accessible, using contrast ratios, semantic HTML, proper aria-labeling, keyboard only testing, and Lighthouse audits.
+- How to better make pages accessible, using contrast ratios, semantic HTML, proper aria-labeling, keyboard only testing, and Chrome Lighthouse audits.
 - Knew I wanted to go back and improve my code but learned the word **Refactoring**! Excited to go back and improve upon what I've done!
 - Learned that when you navigate a user from your website you want to add target="\_blank" and rel="noopener noreferrer" to protect the user (so in other words learned a small amount of cybersecurity, which I am very interested in learning about as well).
 - I work best designing from mobile and then going into desktop. My brain seems to work better doing it this way. I have designed the opposite way twice (including this time) and it just doesn't work as well for me.
