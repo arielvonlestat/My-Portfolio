@@ -19,135 +19,142 @@
     <script src="JS/app.js" defer></script>
   </head>
   <body>
-    <div class="hero">
-      <div class="intro">
-        <h1>Joshua Martin</h1>
-        <p id="shown-text">
-          Well hello there, my name is...um well it’s over there, yeah to the
-          left. I'm a developer in training.
-        </p>
-        <p id="hidden-text">
-          Well hello there, my name is...um well it’s over there, yep up there,
-          above me. I’m currently a developer in training.
-        </p>
-      </div>
-      <div class="navigation">
-        <div id="about">
-          <a href="Pages/aboutme.html" class="aboutme">About</a>
-          <div class="popup-aboutme">
-            <div class="popup-info">
-              <p>&star; Love Board Games</p>
-              <p>&star; Love Baking</p>
-              <p>&star; Former &#x1F37A; Brewer</p>
-              <p>&star; Super Cool Wife</p>
-              <p>&star; Super Cool Kids</p>
+    <main>
+      <div class="hero">
+        <div class="intro">
+          <h1>Joshua Martin</h1>
+          <p id="shown-text">
+            Well hello there, my name is...um well it’s over there, yeah to the
+            left. I'm a developer in training.
+          </p>
+          <p id="hidden-text">
+            Well hello there, my name is...um well it’s over there, yep up
+            there, above me. I’m currently a developer in training.
+          </p>
+        </div>
+        <nav aria-label="main" class="navigation">
+          <div id="about">
+            <a href="Pages/aboutme.html" class="aboutme">About</a>
+            <div class="popup-aboutme">
+              <div class="popup-info">
+                <p>&star; Love Board Games</p>
+                <p>&star; Love Baking</p>
+                <p>&star; Former &#x1F37A; Brewer</p>
+                <p>&star; Super Cool Wife</p>
+                <p>&star; Super Cool Kids</p>
+              </div>
             </div>
           </div>
-        </div>
-        <div id="projects">
-          <a href="Pages/projects.html" class="projects">Projects</a>
-          <div class="popup-projects">
-            <p>&star; Bento Grid</p>
-            <p>&star; Article Preview</p>
-            <p>&star; Meet Landing Page</p>
-            <p>&star; Testimonials Grid</p>
-            <p>&star; Appliance Inventory App</p>
+          <div id="projects">
+            <a href="Pages/projects.html" class="projects">Projects</a>
+            <div class="popup-projects">
+              <p>&star; Bento Grid</p>
+              <p>&star; Article Preview</p>
+              <p>&star; Meet Landing Page</p>
+              <p>&star; Testimonials Grid</p>
+              <p>&star; Appliance Inventory App</p>
+            </div>
           </div>
-        </div>
-        <div id="skills">
-          <a href="Pages/skills.html" class="skills">Skills</a>
-          <div class="popup-skills">
-            <p>&star; HTML</p>
-            <p>&star; CSS</p>
-            <p>&star; JavaScript</p>
-            <p>&star; Git & GitHub</p>
-            <p>&star; Figma</p>
+          <div id="skills">
+            <a href="Pages/skills.html" class="skills">Skills</a>
+            <div class="popup-skills">
+              <p>&star; HTML</p>
+              <p>&star; CSS</p>
+              <p>&star; JavaScript</p>
+              <p>&star; Git & GitHub</p>
+              <p>&star; Figma</p>
+            </div>
           </div>
-        </div>
-        <div id="contact">
-          <a href="Pages/contact.html" class="contact">Contact</a>
-          <div class="popup-contact">
-            <p>&star; You</p>
-            <p>&star; Should</p>
-            <p>&star; Totally</p>
-            <p>&star; Contact Me</p>
+          <div id="contact">
+            <a href="Pages/contact.html" class="contact">Contact</a>
+            <div class="popup-contact">
+              <p>&star; You</p>
+              <p>&star; Should</p>
+              <p>&star; Totally</p>
+              <p>&star; Contact Me</p>
+            </div>
           </div>
+          <div class="popup-invitation">
+            <p>Click Your Boots & Tap Again</p>
+            <p>That'll Get You There My Friend!</p>
+          </div>
+          <!-- </div> -->
+        </nav>
+        <div class="outro">
+          <p>
+            When I grow up I’d like to be a Frontend Developer before the robots
+            take over and I become obsolete!
+          </p>
+          <h2>Ensign Debugger</h2>
         </div>
-        <div class="popup-invitation">
-          <p>Click Your Boots & Tap Again</p>
-          <p>That'll Get You There My Friend!</p>
-        </div>
-      </div>
-      <div class="outro">
-        <p>
-          When I grow up I’d like to be a Frontend Developer before the robots
-          take over and I become obsolete!
-        </p>
-        <h2>Ensign Debugger</h2>
-      </div>
 
-      <span class="line"></span>
-      <div class="bottom-navigation">
-        <a
-          href="Assets/Resumes/Joshua_Martin_Frontend_Developer_Resume_Digital - Google Docs.pdf"
-          id="realresume"
-          target="_blank"
-          rel="noopener noreferrer"
-          >Real Resume</a
-        >
-        <div class="linkicons">
+        <span class="line"></span>
+        <nav aria-label="profile links and resumes" class="bottom-navigation">
           <a
-            href="https://www.linkedin.com/in/josh-martin-3b735244a/"
+            href="Assets/Resumes/Joshua_Martin_Frontend_Developer_Resume_Digital - Google Docs.pdf"
+            id="realresume"
             target="_blank"
             rel="noopener noreferrer"
+            >Real Resume<span class="visually-hidden">
+              (PDF, opens in new tab)</span
+            ></a
           >
-            <img
-              src="Assets/Images/linkedin.png"
-              alt="Josh Martin's LinkedIn"
-              class="linkedin"
-            />
-          </a>
+          <div class="linkicons">
+            <a
+              href="https://www.linkedin.com/in/josh-martin-3b735244a/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                src="Assets/Images/linkedin.png"
+                alt="Josh Martin's LinkedIn (opens in new tab)"
+                class="linkedin"
+              />
+            </a>
+            <a
+              href="https://github.com/arielvonlestat"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                src="Assets/Images/github.png"
+                alt="Josh Martin's GitHub (opens in new tab)"
+                class="github"
+              />
+            </a>
+            <a
+              href="https://www.frontendmentor.io/profile/arielvonlestat"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                src="Assets/Images/frontendmentor.png"
+                alt="Josh Martin's Frontend Mentor (opens in new tab)"
+                class="frontendmentor"
+              />
+            </a>
+            <a href="mailto:joshmartin.frontend.dev@gmail.com">
+              <img
+                src="Assets/Images/email.png"
+                alt="Email Josh Martin"
+                class="email"
+                width="65px"
+                height="65px"
+              />
+            </a>
+          </div>
           <a
-            href="https://github.com/arielvonlestat"
+            href="Assets/Resumes/Fun Resume - Google Docs.pdf"
+            id="fakeresume"
             target="_blank"
             rel="noopener noreferrer"
+            >Fun Resume<span class="visually-hidden">
+              (PDF, opens in new tab)</span
+            ></a
           >
-            <img
-              src="Assets/Images/github.png"
-              alt="Josh Martin's GitHub"
-              class="github"
-            />
-          </a>
-          <a
-            href="https://www.frontendmentor.io/profile/arielvonlestat"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <img
-              src="Assets/Images/frontendmentor.png"
-              alt="Josh Martin's Frontend Mentor"
-              class="frontendmentor"
-            />
-          </a>
-          <a href="mailto:joshmartin.frontend.dev@gmail.com">
-            <img
-              src="Assets/Images/email.png"
-              alt="Email Josh Martin"
-              class="email"
-              width="65px"
-              height="65px"
-            />
-          </a>
-        </div>
-        <a
-          href="Assets/Resumes/Fun Resume - Google Docs.pdf"
-          id="fakeresume"
-          target="_blank"
-          rel="noopener noreferrer"
-          >Fun Resume</a
-        >
+        </nav>
       </div>
-    </div>
+    </main>
     <footer>
       <a href="https://www.flaticon.com/free-icons/cow" title="cow icons"
         >The Cow favicon was created by Magnific - Flaticon</a
