@@ -62,14 +62,12 @@
   line-height: 2.5rem;
 }
 
-#aboutme-less p,
-#aboutme-more p,
-#aboutme-learning p,
-blockquote {
+ul,
+figure {
   text-wrap: balance;
 }
 
-blockquote {
+figure {
   padding-block: 2.875rem;
   font-size: calc(2rem * var(--font-scale));
   color: var(--AccentGold);
@@ -77,6 +75,12 @@ blockquote {
   text-align: center;
   width: 97%;
   line-height: 2.5rem;
+}
+
+ul {
+  list-style: disc;
+  list-style-position: inside;
+  text-align: center;
 }
 
 @media (max-width: 902px) {
