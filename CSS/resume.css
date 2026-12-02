@@ -1,3 +1,8 @@
+body {
+  padding: 4rem;
+  text-wrap: balance;
+}
+
 main {
   background-color: white;
   border: 5px solid var(--AccentGold);
@@ -9,7 +14,7 @@ main {
   flex-direction: column;
   gap: 1rem;
   max-width: 700px;
-  max-height: 1960px;
+  height: auto;
 }
 
 h1 {
@@ -60,7 +65,7 @@ p {
   font-size: 16px;
 }
 
-.featuredProjects,
+.featured-projects,
 .links {
   display: flex;
   gap: 0.5rem;
@@ -84,4 +89,87 @@ p {
   justify-content: center;
   align-items: center;
   gap: 1rem;
+}
+
+.roles {
+  display: flex;
+  gap: 0.3rem;
+}
+
+@media (max-width: 822px) {
+  .featured-projects {
+    flex-direction: column;
+  }
+
+  .breakpoint1 {
+    display: none;
+  }
+}
+
+@media (max-width: 582px) {
+  .links {
+    flex-direction: column;
+  }
+
+  .heading {
+    align-items: flex-start;
+  }
+
+  body {
+    padding: 0;
+    background-color: white;
+  }
+
+  main {
+    background-color: white;
+    border: none;
+    border-radius: none;
+  }
+
+  footer a {
+    color: black;
+  }
+}
+
+@media (max-width: 484px) {
+  .projects {
+    text-decoration: underline;
+  }
+
+  .breakpoint2 {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .breakpoint3 {
+    display: none;
+  }
+}
+
+@media (max-width: 355px) {
+  .breakpoint4 {
+    display: none;
+  }
+
+  .roles {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    text-decoration: none;
+  }
+
+  .dates {
+    flex-direction: row;
+  }
+}
+
+@media (max-width: 370px) {
+  footer a {
+    font-size: 0.8rem;
+  }
+
+  .downloadable-resume {
+    font-size: 1rem;
+  }
 }
