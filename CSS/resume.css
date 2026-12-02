@@ -33,6 +33,7 @@ h3 {
   text-decoration: underline;
   color: var(--HeaderBackground);
   font-weight: 600;
+  text-transform: uppercase;
 }
 
 h5 {
