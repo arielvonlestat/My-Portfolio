@@ -97,6 +97,16 @@ p {
   gap: 0.3rem;
 }
 
+#site-navigation {
+  border: none;
+  background-color: var(--HeaderBackground);
+}
+
+#site-navigation a {
+  font-size: 1.5rem;
+  padding-inline: 0.5rem;
+}
+
 @media (max-width: 822px) {
   .featured-projects {
     flex-direction: column;
@@ -125,9 +135,19 @@ p {
     background-color: white;
     border: none;
     border-radius: none;
+    padding-bottom: 0;
   }
 
   footer a {
+    color: black;
+  }
+
+  #site-navigation {
+    border: none;
+    background-color: white;
+  }
+
+  #site-navigation a {
     color: black;
   }
 }
@@ -146,6 +166,24 @@ p {
   .breakpoint3 {
     display: none;
   }
+
+  #site-navigation a {
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 390px) {
+  footer a {
+    font-size: 0.8rem;
+  }
+
+  .downloadable-resume {
+    font-size: 1rem;
+  }
+
+  #site-navigation a {
+    font-size: 1.1rem;
+  }
 }
 
 @media (max-width: 355px) {
@@ -163,14 +201,10 @@ p {
   .dates {
     flex-direction: row;
   }
-}
 
-@media (max-width: 370px) {
-  footer a {
-    font-size: 0.8rem;
-  }
-
-  .downloadable-resume {
-    font-size: 1rem;
+  #site-navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
   }
 }

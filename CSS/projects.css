@@ -164,6 +164,16 @@
   .projects-line3 {
     display: none;
   }
+
+  #site-navigation {
+    border: none;
+    background-color: var(--HeaderBackground);
+    padding-top: 0;
+  }
+
+  #site-navigation a {
+    font-size: 2rem;
+  }
 }
 
 @media (max-width: 772px) {
@@ -174,6 +184,10 @@
   .projects-page h2,
   .projects-page h1 {
     --font-scale: 0.5;
+  }
+
+  #site-navigation a {
+    font-size: 1.7rem;
   }
 }
 
@@ -225,9 +239,21 @@
     background-color: var(--MainBackground);
     color: var(--HeaderText);
   }
+
+  #site-navigation {
+    padding-top: 0;
+  }
+
+  #site-navigation a {
+    font-size: 1.1rem;
+  }
+
+  .projects-page {
+    padding-bottom: 0.5rem;
+  }
 }
 
-@media (max-width: 396px) {
+@media (max-width: 416px) {
   .projects-header h3 {
     --font-scale: 0.5;
   }
@@ -239,5 +265,11 @@
 
   .projects-page a {
     --font-scale: 0.7;
+  }
+
+  #site-navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
   }
 }

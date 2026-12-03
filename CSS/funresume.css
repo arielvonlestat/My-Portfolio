@@ -91,6 +91,16 @@ h4 {
   padding-bottom: 3.6rem;
 }
 
+#site-navigation {
+  border: none;
+  background-color: var(--HeaderBackground);
+}
+
+#site-navigation a {
+  font-size: 1.5rem;
+  padding-inline: 0.5rem;
+}
+
 @media (max-width: 823px) {
   h3 {
     display: flex;
@@ -113,6 +123,7 @@ h4 {
     background-color: white;
     border: none;
     border-radius: none;
+    padding-bottom: 0;
   }
 
   footer a {
@@ -121,6 +132,15 @@ h4 {
 
   h1 {
     font-size: 2rem;
+  }
+
+  #site-navigation {
+    border: none;
+    background-color: white;
+  }
+
+  #site-navigation a {
+    color: black;
   }
 }
 
@@ -141,6 +161,11 @@ h4 {
   .right-side {
     margin-top: -0.7rem;
   }
+
+  #site-navigation a {
+    font-size: 1.2rem;
+    padding-inline: 0.5rem;
+  }
 }
 
 @media (max-width: 417px) {
@@ -149,7 +174,7 @@ h4 {
   }
 }
 
-@media (max-width: 370px) {
+@media (max-width: 373px) {
   footer a {
     font-size: 0.8rem;
   }
@@ -160,5 +185,11 @@ h4 {
 
   .downloadable-resume {
     font-size: 1rem;
+  }
+
+  #site-navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
   }
 }

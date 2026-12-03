@@ -70,6 +70,11 @@
   width: 100%;
 }
 
+footer {
+  padding-top: 3rem;
+  text-align: center;
+}
+
 @media (max-width: 1200px) {
   .contact-page h1 {
     padding-inline: 2rem;
@@ -121,12 +126,28 @@
     max-width: 50px;
     max-height: 50px;
   }
+
+  #site-navigation a {
+    font-size: 1.9rem;
+  }
 }
 
 @media (max-width: 708px) {
   body {
     background-color: var(--HeaderBackground);
   }
+
+  footer {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding-top: 3rem;
+  }
+
+  .icons {
+    font-size: 0.8rem;
+  }
+
   .contact-page {
     border: none;
     background-color: var(--HeaderBackground);
@@ -152,6 +173,21 @@
     border: 2px solid var(--AccentGold);
     background-color: var(--MainBackground);
   }
+
+  #site-navigation {
+    border: none;
+    background-color: var(--HeaderBackground);
+    padding: 0;
+  }
+
+  #site-navigation a {
+    font-size: 1.3rem;
+    padding-inline: 0.5rem;
+  }
+
+  #contacts {
+    padding-bottom: 0.5rem;
+  }
 }
 
 @media (max-width: 478px) {
@@ -161,11 +197,22 @@
   .contact-page p {
     width: 100%;
   }
+  #site-navigation a {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 427px) {
+  #site-navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
 }
 
 @media (max-width: 413px) {
   .contact-page h1 {
-    --font-scale: 0.4;
+    --font-scale: 0.3;
   }
 
   .contact-page p {

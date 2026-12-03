@@ -83,6 +83,11 @@ ul {
   text-align: center;
 }
 
+.main {
+  text-align: center;
+  padding-bottom: 1rem;
+}
+
 @media (max-width: 902px) {
   .aboutme-page h1 {
     padding-inline: 1.5rem;
@@ -135,6 +140,17 @@ ul {
     text-decoration-color: var(--AccentGold);
     text-underline-offset: 8px;
   }
+
+  #site-navigation {
+    border: none;
+    background-color: var(--HeaderBackground);
+  }
+}
+
+@media (max-width: 484px) {
+  #site-navigation a {
+    font-size: 1.5rem;
+  }
 }
 
 @media (max-width: 400px) {
@@ -144,5 +160,16 @@ ul {
 
   .aboutme-page h2 {
     --font-scale: 1;
+  }
+
+  #site-navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding-top: 0;
+  }
+
+  #aboutme-less {
+    padding-bottom: 0.5rem;
   }
 }
