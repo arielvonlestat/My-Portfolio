@@ -9,6 +9,8 @@
 :root {
   --font-scale: 1;
   font-size: calc(100% * var(--font-scale));
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 @font-face {
