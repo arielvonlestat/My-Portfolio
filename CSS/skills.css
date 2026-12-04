@@ -43,6 +43,7 @@
   font-weight: 700;
 }
 
+.skill-boxes li,
 .skill-boxes p {
   font-size: calc(1.6rem * var(--font-scale));
 }
@@ -74,7 +75,7 @@
   padding-right: 1rem;
 }
 
-#html-css p {
+#html-css li {
   width: 90%;
 }
 
@@ -169,11 +170,6 @@
   font-weight: 500;
 }
 
-footer {
-  display: flex;
-  gap: 8rem;
-}
-
 #credit a {
   position: relative;
   top: 2rem;
@@ -187,9 +183,20 @@ footer {
   padding-bottom: 3rem;
 }
 
+.bragging {
+  width: 55%;
+  display: flex;
+  justify-content: space-between;
+}
+
+main {
+  padding-bottom: 0;
+}
+
 @media (max-width: 1355px) {
   .skill-boxes h2,
   .skill-boxes p,
+  .skill-boxes li,
   #notes-taken,
   #contrast-ratios {
     --font-scale: 0.8;
@@ -322,10 +329,6 @@ footer {
     font-weight: 700;
   }
 
-  footer {
-    gap: 0;
-  }
-
   #site-navigation {
     border: none;
     background-color: var(--HeaderBackground);
@@ -335,6 +338,13 @@ footer {
 
   #site-navigation a {
     font-size: 1.5rem;
+  }
+
+  .bragging {
+    padding-block: 1rem;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
   }
 }
 
@@ -354,8 +364,8 @@ footer {
     padding-block: 1.5rem;
   }
 
-  #html-css p,
-  #git-github p,
+  #html-css li,
+  #git-github li,
   #git-github h2 {
     width: 150%;
   }
@@ -389,10 +399,6 @@ footer {
 
   .skills-page {
     border: none;
-  }
-
-  footer {
-    padding-bottom: 0;
   }
 
   main {
