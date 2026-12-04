@@ -100,11 +100,16 @@ p {
 #site-navigation {
   border: none;
   background-color: var(--HeaderBackground);
+  padding-block: 2rem;
+  display: grid;
+  justify-items: center;
+  grid-template-columns: repeat(6, max-content);
+  grid-template-rows: repeat(2, max-content);
+  gap: 1rem;
 }
 
 #site-navigation a {
   font-size: 1.5rem;
-  padding-inline: 0.5rem;
 }
 
 @media (max-width: 822px) {
@@ -114,6 +119,16 @@ p {
 
   .breakpoint1 {
     display: none;
+  }
+
+  #skills,
+  #contact,
+  #resume {
+    grid-row: 2/2;
+  }
+
+  #site-navigation {
+    padding-left: 3rem;
   }
 }
 
@@ -149,6 +164,7 @@ p {
 
   #site-navigation a {
     color: black;
+    font-size: 1.3rem;
   }
 }
 
@@ -168,17 +184,24 @@ p {
   }
 
   #site-navigation a {
-    font-size: 1.3rem;
+    font-size: 1rem;
   }
 }
 
-@media (max-width: 390px) {
+@media (max-width: 400px) {
   footer a {
     font-size: 0.8rem;
   }
 
   .downloadable-resume {
     font-size: 1rem;
+  }
+
+  #site-navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding-left: 0;
   }
 
   #site-navigation a {
@@ -200,11 +223,5 @@ p {
 
   .dates {
     flex-direction: row;
-  }
-
-  #site-navigation {
-    display: flex;
-    flex-direction: column;
-    gap: 1.5rem;
   }
 }
