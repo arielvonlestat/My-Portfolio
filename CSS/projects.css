@@ -83,6 +83,10 @@
   padding-block: 1rem;
 }
 
+footer {
+  padding-top: 3rem;
+}
+
 @media (max-width: 1380px) {
   .projects-header h3,
   .projects-page h1,
