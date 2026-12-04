@@ -184,6 +184,7 @@ footer {
 #site-navigation {
   position: relative;
   top: 2rem;
+  padding-bottom: 3rem;
 }
 
 @media (max-width: 1355px) {
