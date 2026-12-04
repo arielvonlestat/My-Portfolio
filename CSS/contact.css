@@ -75,6 +75,17 @@ footer {
   text-align: center;
 }
 
+.fancy {
+  font-size: 2.5rem;
+  font-variant: small-caps;
+}
+
+.icons {
+  display: flex;
+  flex-direction: column;
+  padding-bottom: 1.5rem;
+}
+
 @media (max-width: 1200px) {
   .contact-page h1 {
     padding-inline: 2rem;

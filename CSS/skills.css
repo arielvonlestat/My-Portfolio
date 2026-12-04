@@ -193,6 +193,10 @@ main {
   padding-bottom: 0;
 }
 
+footer {
+  margin-top: -1rem;
+}
+
 @media (max-width: 1355px) {
   .skill-boxes h2,
   .skill-boxes p,
