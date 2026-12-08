@@ -22,12 +22,12 @@ h1 {
   font-family: "Playfair Display", sans-serif;
 }
 
-h2 {
+.AFD {
   font-family: "Playfair Display", sans-serif;
   font-size: 1.5rem;
 }
 
-h3 {
+h2 {
   font-family: "Playfair Display", sans-serif;
   font-size: 1.2rem;
   text-decoration: underline;
@@ -36,19 +36,20 @@ h3 {
   text-transform: uppercase;
 }
 
-h5 {
+h4 {
   text-decoration: underline;
 }
 
+h3,
 h4,
-h5,
 a,
-nav {
+.links,
+.featured-projects {
   font-family: "Playfair Display", sans-serif;
   font-size: 1rem;
 }
 
-ul {
+.bulletpoints {
   padding-left: 1rem;
   line-height: 1.2rem;
   font-size: 0.9rem;
@@ -56,13 +57,14 @@ ul {
 }
 
 span,
-h5,
-nav {
+h4,
+.links,
+.featured-projects {
   font-family: "Playfair Display", sans-serif;
   font-weight: bold;
 }
 
-p {
+.paragraphs {
   font-size: 1rem;
 }
 
@@ -112,13 +114,15 @@ p {
   font-size: 1.5rem;
 }
 
+#featured-projects {
+  font-family: "Playfair Display", sans-serif;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
 @media (max-width: 822px) {
   .featured-projects {
     flex-direction: column;
-  }
-
-  .breakpoint1 {
-    display: none;
   }
 
   #skills,
