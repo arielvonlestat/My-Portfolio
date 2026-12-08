@@ -94,6 +94,12 @@ h4 {
 #site-navigation {
   border: none;
   background-color: var(--HeaderBackground);
+  padding-block: 2rem;
+  display: grid;
+  justify-items: center;
+  grid-template-columns: repeat(6, max-content);
+  grid-template-rows: repeat(2, max-content);
+  gap: 1rem;
 }
 
 #site-navigation a {
@@ -110,6 +116,15 @@ h4 {
 
   .breakpoint {
     display: none;
+  }
+
+  #site-navigation {
+    gap: 0.5rem;
+  }
+
+  #site-navigation a {
+    font-size: 1.2rem;
+    padding-inline: 0.5rem;
   }
 }
 
@@ -137,10 +152,22 @@ h4 {
   #site-navigation {
     border: none;
     background-color: white;
+    justify-items: left;
   }
 
   #site-navigation a {
     color: black;
+  }
+
+  #skills,
+  #contact,
+  #resume {
+    grid-row: 2/2;
+    padding-top: 0.2rem;
+  }
+
+  #site-navigation {
+    padding-left: 4rem;
   }
 }
 
@@ -161,16 +188,15 @@ h4 {
   .right-side {
     margin-top: -0.7rem;
   }
-
-  #site-navigation a {
-    font-size: 1.2rem;
-    padding-inline: 0.5rem;
-  }
 }
 
 @media (max-width: 417px) {
   h1 {
     font-size: 2rem;
+  }
+
+  #site-navigation a {
+    font-size: 1rem;
   }
 }
 
@@ -185,11 +211,5 @@ h4 {
 
   .downloadable-resume {
     font-size: 1rem;
-  }
-
-  #site-navigation {
-    display: flex;
-    flex-direction: column;
-    gap: 1.5rem;
   }
 }
